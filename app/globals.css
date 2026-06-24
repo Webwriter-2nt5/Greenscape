@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-green: #1F7B4A;
+  --color-accent-gold: #D4AF37;
+  --color-neutral-cream: #F9F7F4;
+  --color-deep-charcoal: #2C2C2C;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: Georgia, var(--font-playfair), serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-neutral-cream)] text-[var(--color-deep-charcoal)] antialiased selection:bg-[var(--color-primary-green)] selection:text-white;
+  }
+}

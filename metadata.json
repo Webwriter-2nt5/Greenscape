@@ -1,0 +1,6 @@
+{
+  "name": "GreenScape Innovations",
+  "description": "A luxury residential and commercial landscaping company specializing in sustainable landscape design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
